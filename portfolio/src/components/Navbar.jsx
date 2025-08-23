@@ -7,7 +7,7 @@ export default function Navbar() {
   const links = [
     { id: 1, name: 'Skills', href: '#skills' },
     { id: 2, name: 'Projects', href: '#projects' },
-    { id: 3, name: 'Journey', href: '#journey' },
+    { id: 3, name: 'Volunteering', href: '#volunteering' },
     { id: 4, name: 'Contact', href: '#contact' },
   ];
 

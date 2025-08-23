@@ -1,11 +1,24 @@
-// src/components/Hero.js
-import React from 'react';
+import React, { useCallback } from 'react';
 import { motion } from 'framer-motion';
+import Particles from "react-tsparticles";
+import { loadFull } from "tsparticles";
+import particlesConfig from '../particlesConfig'; // Make sure this path is correct
 
 export default function Hero() {
+  const particlesInit = useCallback(async (engine) => {
+    await loadFull(engine);
+  }, []);
+
   return (
-    <section id="home" className="min-h-screen flex items-center">
-      <div className="container mx-auto px-4 text-center">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <Particles
+        id="tsparticles"
+        init={particlesInit}
+        options={particlesConfig}
+        className="absolute inset-0 z-0"
+      />
+      
+      <div className="relative z-10 container mx-auto px-4 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -30,6 +43,23 @@ export default function Hero() {
           </div>
         </motion.div>
       </div>
+
+      {/* NEW: Elegant Scroll Down Indicator */}
+      <motion.a
+        href="#skills"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 z-10"
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, ease: "easeOut", delay: 0.8 }} // Shorter delay for this version
+      >
+        <div className="w-8 h-14 border-2 border-gray-600 rounded-full flex justify-center items-start p-2">
+          <motion.div
+            className="w-2 h-2 bg-amber-400 rounded-full"
+            animate={{ y: [0, 16, 0] }}
+            transition={{ duration: 1.5, repeat: Infinity, repeatType: "loop", ease: "easeInOut" }}
+          />
+        </div>
+      </motion.a>
     </section>
   );
 }

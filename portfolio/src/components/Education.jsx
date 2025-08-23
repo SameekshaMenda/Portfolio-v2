@@ -9,7 +9,7 @@ export default function Education() {
       title: "B.E. in Computer Science Engineering & Data Science",
       place: "Sahyadri College Of Engineering And Management",
       year: "2022 – 2026",
-      details: "Relevant coursework: Data Structures, Web Development, DBMS, Operating Systems. Current CGPA: 9.2/10",
+      details: " Current CGPA: 9.2/10", //Relevant coursework: Data Structures, Web Development, DBMS, Operating Systems.
     },
     {
       icon: <FaSchool />,

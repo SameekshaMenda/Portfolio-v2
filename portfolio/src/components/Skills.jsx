@@ -86,14 +86,14 @@ export default function Skills() {
                 {category.skills.map((skill) => (
                   <motion.div 
                     key={skill.name}
-                    className="flex flex-col items-center justify-center w-32 h-32 bg-white p-4 rounded-2xl shadow-lg border border-transparent transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-amber-300"
+                    className="flex flex-col items-center justify-center w-32 h-32  p-4 rounded-2xl shadow-lg border border-transparent border transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-gray-600"
                     variants={skillVariants}
                     title={skill.name}
                   >
                     <div className="text-5xl mb-3 flex items-center justify-center h-14">
                       {skill.icon}
                     </div>
-                    <span className="font-semibold text-gray-800 text-sm text-center">
+                    <span className="font-semibold text-gray-400 text-sm text-center">
                       {skill.name}
                     </span>
                   </motion.div>
