@@ -109,10 +109,10 @@ export default function Projects() {
                 </div>
 
                 <div className="mt-auto pt-4 border-t border-gray-100 flex items-center gap-4">
-                  <a href={p.demo} target="_blank" rel="noreferrer"
+                  {/* <a href={p.demo} target="_blank" rel="noreferrer"
                      className="flex-1 text-center px-4 py-2 rounded-lg bg-amber-500 text-black font-bold text-sm hover:bg-amber-600 transition-colors duration-300 flex items-center justify-center gap-2">
                      <FaExternalLinkAlt /> Live Demo
-                  </a>
+                  </a> */}
                   <a href={p.code} target="_blank" rel="noreferrer"
                      className="flex-1 text-center px-4 py-2 rounded-lg border border-zinc-300 text-zinc-700 font-bold text-sm hover:bg-zinc-100 hover:text-black transition-colors duration-300 flex items-center justify-center gap-2">
                      <FaGithub /> Code
