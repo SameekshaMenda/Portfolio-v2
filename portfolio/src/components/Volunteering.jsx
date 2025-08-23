@@ -42,7 +42,7 @@ export default function Volunteering() {
     <section id="volunteering" className="py-24">
       <div className="container mx-auto px-4">
         <h2 className="text-4xl text-center font-extrabold text-white mb-4">
-          Community & Hackathons
+          Community & Volunteering
         </h2>
         <p className="text-lg text-center text-zinc-600 mb-12 max-w-2xl mx-auto">
           Beyond the code, I'm passionate about learning, sharing knowledge, and competing in hackathons.
