@@ -113,8 +113,12 @@ export default function Projects() {
                      className="flex-1 text-center px-4 py-2 rounded-lg bg-amber-500 text-black font-bold text-sm hover:bg-amber-600 transition-colors duration-300 flex items-center justify-center gap-2">
                      <FaExternalLinkAlt /> Live Demo
                   </a> */}
-                  <a href={p.code} target="_blank" rel="noreferrer"
+                  {/* <a href={p.code} target="_blank" rel="noreferrer"
                      className="flex-1 text-center px-4 py-2 rounded-lg border border-zinc-300 text-zinc-700 font-bold text-sm hover:bg-zinc-100 hover:text-black transition-colors duration-300 flex items-center justify-center gap-2">
+                     <FaGithub /> Code
+                  </a> */}
+                  <a href={p.code} target="_blank" rel="noreferrer"
+                     className="flex-1 text-center px-4 py-2 rounded-lg border border-zinc-300 bg-amber-500 text-black font-bold text-sm hover:bg-amber-600 hover:text-black transition-colors duration-300 flex items-center justify-center gap-2">
                      <FaGithub /> Code
                   </a>
                 </div>
